@@ -22,3 +22,22 @@ Personal notes from Section 5 and the VS Code exercises.
 - Assignment 4 used an employee object, `for...in` and object destructuring.
 - Assignment 5 used a typed vaccine array, `push()`, a loop and array destructuring.
 - In VS Code, `tsc.cmd assignment4.ts` compiles the file to JavaScript. The browser console can show output when the generated script is loaded by `index.html`.
+
+## Small examples
+
+```typescript
+const employee = { id: 101, name: "John Doe", salary: 75000 };
+const { name, salary } = employee;
+console.log(name, salary); // John Doe 75000
+```
+
+```typescript
+const vaccines: string[] = ["Johnson & Johnson", "Pfizer"];
+vaccines.push("Moderna");
+const [first, second, third] = vaccines;
+console.log(third); // Moderna
+```
+
+## Learning with AI
+
+AI helped me turn the exercises into short examples and clarify how destructuring works. I can check the output in the browser console and compare it with my expectations.
