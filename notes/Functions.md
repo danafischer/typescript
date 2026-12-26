@@ -34,7 +34,14 @@ Calculate the average of three scores and assign a grade with an `if / else` lad
 ```typescript
 function calculateGrade(math: number, physics: number, chemistry: number): void {
   const average = (math + physics + chemistry) / 3;
-  const grade = average < 70 ? "C" : average < 90 ? "B" : "A";
+  let grade: string;
+  if (average < 70) {
+    grade = "C";
+  } else if (average < 90) {
+    grade = "B";
+  } else {
+    grade = "A";
+  }
   console.log(`Average: ${average}, Grade: ${grade}`);
 }
 calculateGrade(85, 90, 95); // Average: 90, Grade: A
