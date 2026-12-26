@@ -51,4 +51,4 @@ Check boundary values such as 70 and 90. Compile in VS Code with `tsc.cmd assign
 
 ## Learning with AI
 
-Use AI to explain type errors and review boundary cases, then check the result in the console.
+In the AI role play, I explained optional and default parameters, callbacks, returned functions, anonymous functions, overloads and rest parameters. Explaining when to use each helped me review the concepts before Assignment 6.
